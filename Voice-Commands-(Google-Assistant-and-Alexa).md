@@ -13,3 +13,11 @@
 
 - Movie time / Cinema mode (Sets scene in Home Assistant)
 - Party time / Party mode (Sets party scene in Home Assistant)
+
+---
+
+## You can ask Alexa to turn on and off devices by their Home Assistant name:
+
+- Alexa, turn on the living room ball lights
+- Alexa, turn off the coffee pot
+- Alexa, turn on the iPhone charger
