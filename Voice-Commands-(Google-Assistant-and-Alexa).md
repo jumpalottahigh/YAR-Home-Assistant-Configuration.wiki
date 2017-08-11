@@ -5,6 +5,9 @@
 - Turn on TV led / Turn off TV led
 - Turn on computer
 - Turn on window lights / Turn off window lights
+- Turn on ball lights / Turn off ball lights
+- Turn on kitchen ceiling lights / Turn off kitchen ceiling lights
+- Turn on music jar / Turn off music jar
 - Turn on coffee pot / Turn off coffee pot
 - Turn on Anton's room / Turn off Anton's room
 - Bedtime, Time for bed, Time to go to bed (Shuts down all lights)
